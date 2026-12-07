@@ -1,5 +1,10 @@
 {
-  "GHSA-gcqx-w48m-w2h4": "deepmerge: devDependency only, no risk given our usage",
+  "GHSA-ghv9-86vm-4v8m": "cross-spawn: devDependency only, no risk given our usage (only in tests)",
+  "GHSA-m6qr-m48x-3xhh": "cross-spawn: devDependency only, no risk given our usage (only in tests)",
+  "GHSA-w3gc-668g-rf8f": "cross-spawn: devDependency only, no risk given our usage (only in tests)",
   "GHSA-3g3m-2fjr-6pw4": "glob: devDependency only, no risk given our usage (only in tests)",
-  "GHSA-g3hv-75wg-m249": "minimatch: devDependency only, no risk given our usage (only in tests)"
+  "GHSA-qxr8-q827-836c": "glob: devDependency only, no risk given our usage (only in tests)",
+  "GHSA-c6wh-w8c3-cv3g": "glob: devDependency only, no risk given our usage (only in tests)",
+  "GHSA-g3hv-75wg-m249": "minimatch: devDependency only, no risk given our usage (only in tests)",
+  "GHSA-c859-jr93-m5j4": "minimatch: devDependency only, no risk given our usage (only in tests)"
 }

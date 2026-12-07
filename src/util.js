@@ -36,16 +36,14 @@ const getDependency = (name, remote, version) => {
           http.get(remote, (response) => {
             const { statusCode } = response;
             if (statusCode === 200) {
-              return response
-                .on('error', (err) => reject(err))
-                .pipe(tar.x(
-                  {
-                    strip: 1,
-                    C: path,
-                  },
-                ))
-                .on('error', (err) => reject(err))
-                .on('end', () => resolve(path));
+              return tar.extract(
+                {
+                  input: response,
+                  strip: 1,
+                  C: path
+                }
+              ).then(() => resolve(path))
+                .catch((err) => reject(err))
             } if (statusCode === 302) {
               // TODO: avoid infinite loops
               return getDependency(name, response.headers.location, version)
